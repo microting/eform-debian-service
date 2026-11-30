@@ -27,18 +27,18 @@
       </PropertyGroup>
 
       <ItemGroup>
-            <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.4.0.101" />
+            <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="15.0.0" />
             <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="11.0.0" />
             <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="11.0.0" />
             <PackageReference Include="Microsoft.Extensions.DependencyModel" Version="11.0.0" />
             <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
             <PackageReference Include="Microsoft.Extensions.Identity.Stores" Version="11.0.0" />
             <PackageReference Include="Microsoft.Extensions.Localization.Abstractions" Version="11.0.0" />
-            <PackageReference Include="Microting.eForm" Version="11.0.1" />
+            <PackageReference Include="Microting.eForm" Version="11.0.2" />
             <PackageReference Include="Microting.WindowsService.BasePn" Version="2.0.0" />
             <PackageReference Include="QuestPDF" Version="2026.9.2" />
-            <PackageReference Include="Sentry" Version="7.0.1" />
-            <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.156.1" />
+            <PackageReference Include="Sentry" Version="7.1.0" />
+            <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.158.0" />
             <PackageReference Include="System.ComponentModel" Version="4.3.0" />
             <PackageReference Include="System.ComponentModel.Annotations" Version="5.0.0" />
             <PackageReference Include="System.ComponentModel.Composition" Version="11.0.0" />
