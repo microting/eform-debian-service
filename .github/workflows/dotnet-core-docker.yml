@@ -15,6 +15,7 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+      timeout-minutes: 5
     - name: Create docker network
       run: docker network create --driver bridge data
     - name: Start MariaDB
